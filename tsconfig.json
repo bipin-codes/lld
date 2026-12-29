@@ -1,0 +1,10 @@
+{
+    "extends": "./DesignPatterns/tsconfig.json",
+    "compilerOptions": {
+        "typeRoots": ["./DesignPatterns/node_modules/@types"]
+    },
+    "include": [
+        "problems/**/*.ts",
+        "practice/**/*.ts"
+    ]
+}
